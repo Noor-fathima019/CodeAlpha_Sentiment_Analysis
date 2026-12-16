@@ -1,0 +1,26 @@
+Review,Polarity,Sentiment
+This product is amazing and works perfectly.,0.8,Positive
+I am very disappointed with the quality.,-0.9750000000000001,Negative
+"Excellent product, totally worth the money.",0.65,Positive
+The product stopped working after two days.,0.0,Neutral
+Good quality and fast delivery.,0.44999999999999996,Positive
+"Very bad experience, I will never buy again.",-0.9099999999999998,Negative
+I absolutely love this product.,0.5,Positive
+"The product is okay, nothing special.",0.4285714285714286,Positive
+Poor packaging and damaged product.,-0.4,Negative
+Great value for money and excellent quality.,0.9,Positive
+Delivery was late but the product is good.,0.19999999999999998,Positive
+"Completely useless product, waste of money.",-0.35,Negative
+I am satisfied with my purchase.,0.5,Positive
+The quality is average and acceptable.,-0.15,Negative
+"Fantastic product, exceeded my expectations.",0.4,Positive
+Not happy with the product performance.,-0.4,Negative
+Very comfortable and easy to use.,0.4766666666666667,Positive
+The product is neither good nor bad.,5.551115123125783e-17,Positive
+"Highly recommended, excellent experience.",0.58,Positive
+Terrible quality and poor customer service.,-0.7,Negative
+Works exactly as described.,0.25,Positive
+I regret buying this product.,0.0,Neutral
+Affordable price and decent quality.,0.16666666666666666,Positive
+Absolutely wonderful shopping experience.,1.0,Positive
+The product has some issues but is usable.,0.0,Neutral
